@@ -1,0 +1,1 @@
+# obj-medidor-de-temperatura-amany
